@@ -34,7 +34,7 @@ pip install -r requirements.txt
 API_KEY=your_gemini_api_key_here
 
 ## Usage
-python organizer.py
+1. python organizer.py
 
-Enter the full path of the folder you want to sort when prompted
+2. Enter the full path of the folder you want to sort when prompted
 example: C:\Users\YourName\Downloads

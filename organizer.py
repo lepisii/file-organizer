@@ -26,7 +26,7 @@ while True:
 if os.path.exists(memory_file):
     with open(memory_file, "r") as f:
         file_categories = json.load(f)
-    print("Memory loaded from local file!")
+    print("Memory loaded from local file")
 else:
     file_categories = {
         "Images": [".jpg", ".jpeg", ".png", ".gif"],
@@ -88,7 +88,7 @@ for filename in os.listdir(target_directory):
             
     # If it's not in memory
     if not category_found:
-        print(f"Unknown extension found: {file_extension}. Asking AI...")
+        print(f"Unknown extension found: {file_extension}. Asking AI: ")
         
         ai_category = ask_ai_for_category(file_extension)
         print(f"AI suggested folder: {ai_category}")

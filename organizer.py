@@ -12,7 +12,6 @@ client = genai.Client(api_key=API_KEY)
 script_directory = os.path.dirname(os.path.abspath(__file__))
 memory_file = os.path.join(script_directory, "saved_category.json")
 
-# 2. Ask the user for the target directory and validate it
 while True:
     target_directory = input("Please enter the full path of the folder you want to sort: ").strip()
     target_directory = target_directory.strip('"').strip("'")
@@ -23,7 +22,7 @@ while True:
     else:
         print("Error: That folder does not exist. Please try again.\n")
 
-#Load or create memory
+# Load or create memory
 if os.path.exists(memory_file):
     with open(memory_file, "r") as f:
         file_categories = json.load(f)
